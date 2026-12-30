@@ -14,9 +14,9 @@ concurrency:
 
 env:
   # Languages left out of the line count. Blade and PHP come from the hosting
-  # panel we run rather than from code we wrote, so counting them would inflate
-  # the figure. Empty this to count everything the organisation holds.
-  EXCLUDED_LANGUAGES: 'PHP,Blade'
+  # panel we run, and HTML is mostly exported pages, so counting them would
+  # inflate the figure. Empty this to count everything the organisation holds.
+  EXCLUDED_LANGUAGES: 'PHP,Blade,HTML'
 
 jobs:
   update:
@@ -88,11 +88,11 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Redraw the card with the measured figures
+      - name: Redraw the strip with the measured figures
         env:
           REPOS: ${{ steps.stats.outputs.repos }}
           LOC: ${{ steps.stats.outputs.loc }}
-        run: python profile/scripts/render_card.py --repos "$REPOS" --loc "$LOC"
+        run: python profile/scripts/render_stats.py --repos "$REPOS" --loc "$LOC"
 
       - name: Commit when something changed
         env:

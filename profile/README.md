@@ -1,9 +1,38 @@
-<div align="center">
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Walyverse/.github/main/profile/assets/card-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Walyverse/.github/main/profile/assets/card-light.svg">
-  <img alt="Walyverse, distributed systems for live game worlds. 42 repositories, 360K+ lines of code, 7+ years of experience. The platform: control plane, identity and state, transactional core, runtime. Ferry, configuration distribution for server fleets, ferry.walyverse.fr. Built with Java, TypeScript, Node.js, Python, Next.js, MySQL, PostgreSQL, Redis, Docker and Stripe. Contact contact@walyverse.com" src="https://raw.githubusercontent.com/Walyverse/.github/main/profile/assets/card-dark.svg" width="100%">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Walyverse/.github/main/profile/assets/hero-mobile.webp">
+  <img src="https://raw.githubusercontent.com/Walyverse/.github/main/profile/assets/hero.webp" width="100%" alt="Walyverse. We make games best played together. Designed and coded by the same team since 2020.">
 </picture>
 
-</div>
+Walyverse is a small independent group. The people who write the code are the ones who answer the community.
+
+## Our projects
+
+<p align="center">
+  <a href="https://astralya.fr"><img src="https://raw.githubusercontent.com/Walyverse/.github/main/profile/assets/astralya.webp" width="272" alt="Astralya, online. Tropical survival where every town grows with its residents."></a>
+  <a href="https://hyleaf.fr"><img src="https://raw.githubusercontent.com/Walyverse/.github/main/profile/assets/hyleaf.webp" width="272" alt="Hyleaf, online. The whole Earth, rebuilt to scale, to explore at your own pace."></a>
+  <a href="https://walyverse.com"><img src="https://raw.githubusercontent.com/Walyverse/.github/main/profile/assets/wynlord.webp" width="272" alt="Wynlord, coming soon. No land is protected here: what you build, you defend."></a>
+</p>
+
+## In numbers
+
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Walyverse/.github/main/profile/assets/stats-mobile.svg">
+  <img src="https://raw.githubusercontent.com/Walyverse/.github/main/profile/assets/stats.svg" width="100%" alt="100,000+ players, 110+ years played together, and the number of repositories and lines of code we maintain.">
+</picture>
+
+## Our tools
+
+We build our own tools too. This one is open to everyone.
+
+<a href="https://ferry.walyverse.fr">
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Walyverse/.github/main/profile/assets/ferry-mobile.webp">
+    <img src="https://raw.githubusercontent.com/Walyverse/.github/main/profile/assets/ferry.webp" width="100%" alt="wFerry. Your config files copied to all your machines, with a backup before every overwrite.">
+  </picture>
+</a>
+
+## Say hello
+
+[walyverse.com](https://walyverse.com) or [contact@walyverse.com](mailto:contact@walyverse.com)
+
+<sub>Minecraft is a trademark of Mojang. Walyverse is neither affiliated with nor endorsed by Mojang or Microsoft.</sub>
