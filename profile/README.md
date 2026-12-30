@@ -1,7 +1,9 @@
+<p>
 <picture>
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Walyverse/.github/main/profile/assets/hero-mobile.webp">
   <img src="https://raw.githubusercontent.com/Walyverse/.github/main/profile/assets/hero.webp" width="100%" alt="Walyverse. We make games best played together. Designed and coded by the same team since 2020.">
 </picture>
+</p>
 
 Walyverse is a small independent group. The people who write the code are the ones who answer the community.
 
