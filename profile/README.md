@@ -10,9 +10,9 @@ Walyverse is a small independent group. The people who write the code are the on
 ## Our projects
 
 <p align="center">
-  <a href="https://astralya.net"><img src="https://raw.githubusercontent.com/Walyverse/.github/main/profile/assets/astralya.webp" width="272" alt="Astralya. Tropical survival where every town grows with its residents."></a>
-  <a href="https://hyleaf.net"><img src="https://raw.githubusercontent.com/Walyverse/.github/main/profile/assets/hyleaf.webp" width="272" alt="Hyleaf. The whole Earth, rebuilt to scale, to explore at your own pace."></a>
-  <a href="https://wynlord.net"><img src="https://raw.githubusercontent.com/Walyverse/.github/main/profile/assets/wynlord.webp" width="272" alt="Wynlord. No land is protected here: what you build, you defend."></a>
+  <a href="https://astralya.net"><img src="https://raw.githubusercontent.com/Walyverse/.github/main/profile/assets/card-astralya.webp" width="272" alt="Astralya. Tropical survival where every town grows with its residents."></a>
+  <a href="https://hyleaf.net"><img src="https://raw.githubusercontent.com/Walyverse/.github/main/profile/assets/card-hyleaf.webp" width="272" alt="Hyleaf. The whole Earth, rebuilt to scale, to explore at your own pace."></a>
+  <a href="https://wynlord.net"><img src="https://raw.githubusercontent.com/Walyverse/.github/main/profile/assets/card-wynlord.webp" width="272" alt="Wynlord. No land is protected here: what you build, you defend."></a>
 </p>
 
 <a href="https://roblox.walyverse.com">
